@@ -165,4 +165,6 @@
       
 𐔌𓈒、ᰍ♪⁠﹒𝓣hanks for reading! !! (๑˃ᴗ˂)ﻭ
 
+<img width="381" height="429" alt="image" src="https://github.com/user-attachments/assets/d085baaf-9e14-42cb-8f58-4964cbae1222" />
+
 ︵︵︵ ๑ ♡ ๑ ︵︵︵
