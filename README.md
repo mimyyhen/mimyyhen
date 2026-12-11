@@ -56,25 +56,113 @@
   <p> ୨୧﹒𝓟eople who like Sae Itoshi and L Lawliet are not welcome near me.﹒︕,𖦹
   <p> ୨୧﹒𝓟eople who thinks that me liking a bad character writing = supporting his actions,, most of the time i just like a extremely bad character for their writing and dislike his actions (𝓛ike Jimmy from Mouthwashing,, i'd NEVER support his actions or forget about it,, but the fact they wrote him as a man that is easy to be found in real life makes me get interested by his character.). 𝓘 will probably get annoyed if you keep distorting my words and block you. ﹒︕,𖦹
   <p> ୨୧﹒𝓟eople who uses their mental health as excuse instead of apologizing for their mistakes.﹒︕,𖦹
+  <p> ୨୧﹒𝓟eople ships Ivan x Till from Alien Stage and Zanka Nijiku x Jabber Wonger from Gachiakuta.﹒︕,𖦹
   <p> ୨୧﹒Sammy booo uglyy uglyyy do not interact boy.... when i catch you..../joke﹒︕,𖦹
   </div>
 </details>
       
   <details>
   <summary><ins>𝓕andons !!</ins></summary>
-    <p> ୨୧﹒txt﹒︕,𖦹
+    <p> ୨୧﹒𝓐lice in 𝓑orderland (planning to read manga!)﹒︕,𖦹
+<p> ୨୧﹒𝓐lien 𝓢tage﹒︕,𖦹
+<p> ୨୧﹒𝓐mphibia﹒︕,𖦹
+<p> ୨୧﹒𝓑lue 𝓛ock﹒︕,𖦹
+<p> ୨୧﹒𝓒lass of '09﹒︕,𖦹
+<p> ୨୧﹒𝓒oraline﹒︕,𖦹
+<p> ୨୧﹒𝓒orpse 𝓑ride﹒︕,𖦹
+<p> ୨୧﹒𝓒reepypasta﹒︕,𖦹
+<p> ୨୧﹒𝓓anganronpa﹒︕,𖦹
+<p> ୨୧﹒𝓓eath 𝓝ote﹒︕,𖦹
+<p> ୨୧﹒𝓓eltarune﹒︕,𖦹
+<p> ୨୧﹒𝓓iary of a 𝓦impy 𝓚id﹒︕,𖦹
+<p> ୨୧﹒𝓓oki 𝓓oki 𝓛iterature 𝓒lub﹒︕,𖦹
+<p> ୨୧﹒𝓔verything but your 𝓛ife﹒︕,𖦹
+<p> ୨୧﹒𝓕ive 𝓝ights at 𝓕reddy's﹒︕,𖦹
+<p> ୨୧﹒𝓕ranbow﹒︕,𖦹
+<p> ୨୧﹒𝓖achiakuta﹒︕,𖦹
+<p> ୨୧﹒𝓖enshin 𝓘mpact﹒︕,𖦹
+<p> ୨୧﹒𝓖ravity 𝓕alls﹒︕,𖦹
+<p> ୨୧﹒𝓖reek 𝓜ythology is not a fandom but.....﹒︕,𖦹
+<p> ୨୧﹒𝓗aunted 𝓗otel﹒︕,𖦹
+<p> ୨୧﹒𝓗eathers﹒︕,𖦹
+<p> ୨୧﹒𝓚indergarten﹒︕,𖦹
+<p> ୨୧﹒𝓛acey 𝓖ames﹒︕,𖦹
+<p> ୨୧﹒𝓛ittle 𝓜isfortune﹒︕,𖦹
+<p> ୨୧﹒𝓜arried in 𝓡ed﹒︕,𖦹
+<p> ୨୧﹒𝓜iraculous﹒︕,𖦹
+<p> ୨୧﹒𝓜onster 𝓗igh﹒︕,𖦹
+<p> ୨୧﹒𝓜outhwashing﹒︕,𖦹
+<p> ୨୧﹒𝓜y 𝓛ittle 𝓟ony﹒︕,𖦹
+<p> ୨୧﹒𝓝eedy 𝓢treamer 𝓞verload﹒︕,𖦹
+<p> ୨୧﹒𝓝o, i'm not a human﹒︕,𖦹
+<p> ୨୧﹒𝓟anty and 𝓢tocking﹒︕,𖦹
+<p> ୨୧﹒𝓟ico school﹒︕,𖦹
+<p> ୨୧﹒𝓟roject 𝓢ekai﹒︕,𖦹
+<p> ୨୧﹒𝓟uella 𝓜agi 𝓜adoka 𝓜agica﹒︕,𖦹
+<p> ୨୧﹒𝓡ide the 𝓒yclone﹒︕,𖦹
+<p> ୨୧﹒𝓡ound 6﹒︕,𖦹
+<p> ୨୧﹒𝓢aihate 𝓢tation﹒︕,𖦹
+<p> ୨୧﹒𝓢ally 𝓕ace﹒︕,𖦹
+<p> ୨୧﹒𝓢anrio﹒︕,𖦹
+<p> ୨୧﹒𝓢chool 𝓑us 𝓖raveyard﹒︕,𖦹
+<p> ୨୧﹒𝓢kullgirls﹒︕,𖦹
+<p> ୨୧﹒𝓢outh 𝓟ark﹒︕,𖦹
+<p> ୨୧﹒𝓢piderverse﹒︕,𖦹
+<p> ୨୧﹒𝓢teven 𝓤niverse﹒︕,𖦹
+<p> ୨୧﹒𝓣angled﹒︕,𖦹
+<p> ୨୧﹒𝓣he 𝓞wl 𝓗ouse﹒︕,𖦹
+<p> ୨୧﹒𝓤ndertale﹒︕,𖦹
+<p> ୨୧﹒𝓥ocaloid﹒︕,𖦹
+<p> ୨୧﹒𝓦atashi ga 𝓜otenai no wa 𝓓ō 𝓚angaetemo 𝓞maera ga 𝓦arui!﹒︕,𖦹
+<p> ୨୧﹒𝓨akusoku no 𝓝everland﹒︕,𖦹
+<p> ୨୧﹒𝓨andere 𝓢imulator﹒︕,𖦹
   <div align="center">
   </div>
 </details>
       
   <details>
   <summary><ins>𝓕avorite 𝓒haracters !!</ins></summary>
-    <p> ୨୧﹒txt﹒︕,𖦹
+    <p> ୨୧﹒𝓐lexis 𝓝ess﹒︕,𖦹
+<p> ୨୧﹒𝓑unny 𝓘glesias﹒︕,𖦹
+<p> ୨୧﹒𝓒iel 𝓟hantomhive﹒︕,𖦹
+<p> ୨୧﹒𝓓ipper 𝓟ines﹒︕,𖦹
+<p> ୨୧﹒𝓓raculaura﹒︕,𖦹
+<p> ୨୧﹒𝓓urian﹒︕,𖦹
+<p> ୨୧﹒𝓕elix 𝓕athom﹒︕,𖦹
+<p> ୨୧﹒𝓕ollo 𝓣unito﹒︕,𖦹
+<p> ୨୧﹒𝓗aru 𝓐kinashi﹒︕,𖦹
+<p> ୨୧﹒𝓗ikari 𝓚uina﹒︕,𖦹
+<p> ୨୧﹒𝓗iyoko 𝓢aionji﹒︕,𖦹
+<p> ୨୧﹒𝓚𝓐ngel﹒︕,𖦹
+<p> ୨୧﹒𝓛acey﹒︕,𖦹
+<p> ୨୧﹒𝓛ucy 𝓜aud 𝓜ontgomery﹒︕,𖦹
+<p> ୨୧﹒𝓛uka﹒︕,𖦹
+<p> ୨୧﹒𝓜ail 𝓙eevas﹒︕,𖦹
+<p> ୨୧﹒𝓝am-𝓖yu﹒︕,𖦹
+<p> ୨୧﹒𝓝ate 𝓡iver﹒︕,𖦹
+<p> ୨୧﹒𝓝athaniel 𝓚urtzberg﹒︕,𖦹
+<p> ୨୧﹒𝓡in 𝓘toshi﹒︕,𖦹
+<p> ୨୧﹒𝓡yusei 𝓢hidou﹒︕,𖦹
+<p> ୨୧﹒𝓢akutaro 𝓗igashi﹒︕,𖦹
+<p> ୨୧﹒𝓢ayaka 𝓜aizono﹒︕,𖦹
+<p> ୨୧﹒𝓢ayaka 𝓜iki﹒︕,𖦹
+<p> ୨୧﹒𝓢huntaro 𝓒hishiya﹒︕,𖦹
+<p> ୨୧﹒𝓢tan 𝓜arsh﹒︕,𖦹
+<p> ୨୧﹒𝓢ua﹒︕,𖦹
+<p> ୨୧﹒𝓤rumi 𝓐kamaki﹒︕,𖦹
+<p> ୨୧﹒𝓥eronica 𝓢awyer﹒︕,𖦹
+<p> ୨୧﹒𝓩anka 𝓝ijiku﹒︕,𖦹
   <div align="center">
     </div>
 </details>
       
   <details>
   <summary><ins>𝓜y 𝓢weethearts !!</ins></summary>
-    <p> ୨୧﹒txt !﹒︕,𖦹
-  <div align="center">
+    <p> ୨୧﹒𝓢ammy,, my dearest friend <3 “meornia betet tthan mimy x matt smrik” says stupid Sammy ( ｡ •`ᴖ´• ｡) !﹒︕,𖦹
+ <div align="center">
+  </div>
+</details>
+      
+𐔌𓈒、ᰍ♪⁠﹒𝓣hanks for reading! !! (๑˃ᴗ˂)ﻭ
+
+︵︵︵ ๑ ♡ ๑ ︵︵︵
