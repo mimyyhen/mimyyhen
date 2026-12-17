@@ -24,7 +24,7 @@
 
   <div align="center">
     <p> ୨୧﹒𝓘 am easily overwhelmed so sometimes i won't want to talk,, please respect it,, if you don't know whether i'm in the mood to talk or not,, always ask !!﹒︕,𖦹
-    <p> ୨୧﹒𝓘 love Rin Itoshi,, Mail Jeevas,, Veronica Sawyer,, Bunny Iglesias,, Fuyuhiko Kuzuryu,, Sakutaro Higashi,, Sua,, Luka,, Zanka Nijiku,, Nam-Gyu,, etc... if you are as obsessed with them as me,, please,, do not mention because i get uncomfortable with this kind of thing. (MAINLY rin and matt)﹒︕,𖦹
+    <p> ୨୧﹒𝓘 love Rin Itoshi,, Mail Jeevas,, Veronica Sawyer,, Bunny Iglesias,, Fuyuhiko Kuzuryu,, Sakutaro Higashi,, Sua,, Luka,, Zanka Nijiku,, Nam-Gyu,, Arisu Ryohei etc... if you are as obsessed with them as me,, please,, do not mention because i get uncomfortable with this kind of thing. (MAINLY rin,, arisu and matt)﹒︕,𖦹
     <p> ୨୧﹒𝓘 don't like people who just vents,, it's okay to vent with me,, but i don't appreciate people who just talk to me to vent. 𝓘 want to be in your good and bad moments.﹒︕,𖦹
     <p> ୨୧﹒𝓘f you can't respect absent people,, don't try befriending me at all. 𝓘 give my best but i'm still pretty absent.﹒︕,𖦹
     <p> ୨୧﹒𝓘f you joke about people traumas and insecurities without asking first,, i don't want a friend like you.﹒︕,𖦹
@@ -122,7 +122,8 @@
       
   <details>
   <summary><ins>𝓕avorite 𝓒haracters !!</ins></summary>
-    <p> ୨୧﹒𝓐lexis 𝓝ess﹒︕,𖦹
+<p> ୨୧﹒𝓐lexis 𝓝ess﹒︕,𖦹
+<p> ୨୧﹒𝓐risu 𝓡yohei﹒︕,𖦹
 <p> ୨୧﹒𝓑unny 𝓘glesias﹒︕,𖦹
 <p> ୨୧﹒𝓒iel 𝓟hantomhive﹒︕,𖦹
 <p> ୨୧﹒𝓓ipper 𝓟ines﹒︕,𖦹
@@ -131,7 +132,6 @@
 <p> ୨୧﹒𝓕elix 𝓕athom﹒︕,𖦹
 <p> ୨୧﹒𝓕ollo 𝓣unito﹒︕,𖦹
 <p> ୨୧﹒𝓗aru 𝓐kinashi﹒︕,𖦹
-<p> ୨୧﹒𝓗ikari 𝓚uina﹒︕,𖦹
 <p> ୨୧﹒𝓗iyoko 𝓢aionji﹒︕,𖦹
 <p> ୨୧﹒𝓚𝓐ngel﹒︕,𖦹
 <p> ୨୧﹒𝓛acey﹒︕,𖦹
@@ -144,9 +144,9 @@
 <p> ୨୧﹒𝓡in 𝓘toshi﹒︕,𖦹
 <p> ୨୧﹒𝓡yusei 𝓢hidou﹒︕,𖦹
 <p> ୨୧﹒𝓢akutaro 𝓗igashi﹒︕,𖦹
+<p> ୨୧﹒𝓢amura 𝓣akatora﹒︕,𖦹
 <p> ୨୧﹒𝓢ayaka 𝓜aizono﹒︕,𖦹
 <p> ୨୧﹒𝓢ayaka 𝓜iki﹒︕,𖦹
-<p> ୨୧﹒𝓢huntaro 𝓒hishiya﹒︕,𖦹
 <p> ୨୧﹒𝓢tan 𝓜arsh﹒︕,𖦹
 <p> ୨୧﹒𝓢ua﹒︕,𖦹
 <p> ୨୧﹒𝓤rumi 𝓐kamaki﹒︕,𖦹
